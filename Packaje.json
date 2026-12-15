@@ -1,19 +1,15 @@
-Ethernia-online/
-│
-├── public/
-│   ├── index.html
-│   ├── style.css
-│   ├── game.js
-│   ├── assets/
-│   │   ├── characters/
-│   │   ├── monsters/
-│   │   ├── maps/
-│   │   └── effects/
-│   └── src/
-│       ├── scenes/
-│       ├── entities/
-│       └── multiplayer/
-│
-├── package.json
-├── server.js
-└── README.md
+
+{
+  "name": "ethernia-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ethernia Online MMORPG 2D",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
+
