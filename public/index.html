@@ -1,1 +1,29 @@
-
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Ethernia-Online</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-shell">
+  <header><div class="brand">ETHERNIA ONLINE <span>PRE-ALPHA</span></div><div id="status">Explorando: Bosque de Ceniza · <span id="online-status" class="offline">○ Conectando...</span> · Jugadores: <b id="online-count">0</b></div></header>
+  <main>
+    <section id="view-wrap"><canvas id="game" width="960" height="600" aria-label="Mundo del juego"></canvas>
+      <div id="toast"></div>
+      <div id="mobile-controls"><button data-key="ArrowUp">▲</button><div><button data-key="ArrowLeft">◀</button><button data-key="ArrowDown">▼</button><button data-key="ArrowRight">▶</button></div></div>
+    </section>
+    <aside>
+      <div class="panel character"><div class="panel-title">AVENTURERO</div><div class="hero-line"><div class="avatar">✦</div><div><b id="player-name">Viajero</b><small id="class-label">Guerrero · Nivel 1</small></div></div>
+      <div class="stat"><span>VIDA</span><div class="bar"><i id="hpbar"></i></div><b id="hptext">100/100</b></div>
+      <div class="stat"><span>MANÁ</span><div class="bar mana"><i id="mpbar"></i></div><b id="mptext">40/40</b></div>
+      <div class="stat"><span>EXP</span><div class="bar exp"><i id="xpbar"></i></div><b id="xptext">0/30</b></div></div>
+      <div class="panel"><div class="panel-title">ACCIONES</div><button id="attack">⚔ Atacar</button><button id="skill">✧ Golpe arcano <small>(10 maná)</small></button><button id="potion">♥ Poción <small>(recupera vida)</small></button></div>
+      <div class="panel"><div class="panel-title">MISIÓN ACTUAL</div><b>Problemas en el bosque</b><p>Derrota 3 limos sombríos y habla con el Guardián.</p><div id="quest-progress">Limos derrotados: 0/3</div></div>
+      <div class="panel"><div class="panel-title">MOCHILA</div><div id="inventory"><span>🧪 Poción × 3</span><span>🪙 25 monedas</span></div></div>
+      <div class="panel log"><div class="panel-title">REGISTRO</div><div id="log">Bienvenido a Ethernia-Online.</div></div>
+    </aside>
+  </main>
+  <footer>WASD / Flechas: mover · Espacio: atacar · E: hablar · I: mochila · Explora y derrota monstruos</footer>
+</div>
+<script src="game.js"></script>
+</body></html>
