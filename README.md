@@ -1,24 +1,20 @@
-# Ethernia Online — prototipo multijugador 2D
+# Ethernia-Online — prototipo 2D
 
-## Incluye
-- Servidor Node.js con WebSocket.
-- Presencia de jugadores en tiempo real y contador de conectados.
-- Movimiento sincronizado entre clientes.
-- Chat global básico.
-- Mundo 2D, combate local, enemigos, misión y progresión de demo.
+Prototipo original de MMORPG 2D para navegador, inspirado en la estética clásica de los MMORPG retro. No copia recursos, mapas ni código de Mirage Realms Online.
 
-## Probar localmente
-1. Instala Node.js 18 o superior.
-2. En esta carpeta ejecuta `npm install`.
-3. Ejecuta `npm start`.
-4. Abre `http://localhost:10000` en dos ventanas/navegadores para probar la presencia y el chat.
+## Ejecutar
+Abre `index.html` en un navegador moderno. Para desplegar en Render como sitio estático:
+- Build Command: dejar vacío
+- Publish Directory: `.`
 
-## Desplegar en Render
-Crea un **Web Service** desde el repositorio que contenga estos archivos:
-- Build Command: `npm install`
-- Start Command: `npm start`
-- Environment: Node
-Render asignará `PORT` automáticamente. Abre la URL HTTPS que Render entregue; el cliente usará WSS automáticamente.
+## Controles
+- WASD o flechas: moverse
+- Espacio / botón Atacar: atacar
+- E: hablar con el Guardián
+- I: consultar mochila
+- Botón Golpe arcano: habilidad que consume maná
+- Botón Poción: recuperar vida
+- En móvil aparecen controles táctiles.
 
-## Limitaciones importantes de esta versión
-Este es un primer prototipo multijugador: sincroniza posiciones y chat. El combate, los monstruos, el inventario y la experiencia siguen siendo locales en cada navegador. No hay cuentas, guardado persistente, protección anti-trampas, zonas, grupos ni economía compartida todavía. No debe usarse como servidor público de producción sin añadir autenticación, validación autoritativa del juego, límites de frecuencia, persistencia y moderación del chat.
+## Alcance
+Esta es una primera demo local: movimiento, combate básico, enemigos, vida/maná, experiencia, niveles, monedas, pociones y una misión sencilla. Todavía NO es multijugador real ni tiene servidor de cuentas, persistencia, chat o sincronización entre jugadores. Esas funciones requieren backend y base de datos.
